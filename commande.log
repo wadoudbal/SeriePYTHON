@@ -1,0 +1,4 @@
+2025-12-10 12:29:15,664 - INFO - CommandeLogger - Réception de la commande : start
+2025-12-10 12:29:15,667 - DEBUG - CommandeLogger - Traitement en cours pour : start
+2025-12-10 12:29:15,673 - INFO - CommandeLogger - Réception de la commande : danser
+2025-12-10 12:29:15,674 - ERROR - CommandeLogger - Commande invalide : danser
